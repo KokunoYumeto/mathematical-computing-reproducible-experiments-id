@@ -179,10 +179,10 @@ def html_files(config: dict[str, object]) -> list[Path]:
 
 
 def normalize_private_author_metadata(files: list[Path], *, check: bool) -> None:
-    """Keep the Indonesian B80 rebuild source and generated pages pseudonymous."""
+    """Keep the author metadata of the Indonesian B80 rebuild source and generated pages on the AI that wrote the book."""
     if ROOT.name != "mathematical-computing-reproducible-experiments-id":
         return
-    expected = '<meta name="author" content="Program contributor">'
+    expected = '<meta name="author" content="OpenAI Codex (GPT-5.6 Sol dengan reasoning effort ultra)">'
     for path in files:
         text = path.read_text(encoding="utf-8")
         updated, matches = re.subn(
@@ -192,19 +192,19 @@ def normalize_private_author_metadata(files: list[Path], *, check: bool) -> None
             raise RuntimeError(f"unexpected duplicate generated author metadata in {path}")
         if check and matches == 1:
             if expected not in text:
-                raise RuntimeError(f"pseudonymous author metadata missing in {path}")
+                raise RuntimeError(f"author metadata missing in {path}")
         elif not check and updated != text:
             path.write_text(updated, encoding="utf-8", newline="")
     config_path = ROOT / "_quarto.yml"
     config_text = config_path.read_text(encoding="utf-8")
     updated, matches = re.subn(
-        r'(?m)^  author:.*$', '  author: "Program contributor"', config_text, count=1
+        r'(?m)^  author:.*$', '  author: "OpenAI Codex (GPT-5.6 Sol dengan reasoning effort ultra)"', config_text, count=1
     )
     if matches != 1:
         raise RuntimeError("expected one Quarto author field")
     if check:
-        if '  author: "Program contributor"' not in config_text:
-            raise RuntimeError("pseudonymous Quarto author field missing")
+        if '  author: "OpenAI Codex (GPT-5.6 Sol dengan reasoning effort ultra)"' not in config_text:
+            raise RuntimeError("Quarto author field missing")
     elif updated != config_text:
         config_path.write_text(updated, encoding="utf-8", newline="")
 

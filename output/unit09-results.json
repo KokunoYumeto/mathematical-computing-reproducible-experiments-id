@@ -6,12 +6,12 @@
       "media_type": "text/x-python; charset=utf-8",
       "provenance": "kode asli proyek O002",
       "rights": {
-        "license": "MIT",
+        "license": "CC0-1.0",
         "license_file": "LICENSE-CODE.md",
         "third_party_material": false
       },
       "role": "kode transformasi dan manifest",
-      "sha256": "5b26d8ed8fd42c7d088d45e5c638ba7d8b15270c59a43b3de47038b9bf3b55fa"
+      "sha256": "561117f62cce4ced5b84212867a461ba9375f9c32b74657868376ca498dc08b5"
     },
     "configuration": {
       "bytes": 213,
@@ -191,7 +191,7 @@
     "stdlib_only": true
   },
   "lineage": {
-    "code": "5b26d8ed8fd42c7d088d45e5c638ba7d8b15270c59a43b3de47038b9bf3b55fa",
+    "code": "561117f62cce4ced5b84212867a461ba9375f9c32b74657868376ca498dc08b5",
     "configuration": "bdb8cb3ab2fb2c4df71c6a1c22e93332805c875d464fe6118c613da87cf6790d",
     "input": "d95ff18983b68267aa92bf0b55c6b9985faaac992427e25e64dd635db5462b18",
     "output": "6302c34f7980aabf42a2f9bb1382207b3a5723c02670a691b4b8026d47bbac2f",

@@ -11,8 +11,8 @@ second overlapping computing book is required. The selection rests on a
 separate source/coverage audit, not on sunk work or the prior release.
 
 The preserved 12-unit release and the live 14-unit source are wholly original.
-They contain no adapted donor prose, exercises, figures, data, or code. Text is
-CC BY-SA 4.0 and code is MIT. P01/P02 and the selected in-place repairs are also
+They contain no adapted donor prose, exercises, figures, data, or code. Text and
+code are dedicated to the public domain under CC0 1.0. P01/P02 and the selected in-place repairs are also
 original. Completion does not convert a comparator into a component; future
 donor bytes must be declared, licensed, attributed, and reviewed before
 admission.
@@ -42,7 +42,7 @@ quadrature, differentiation, differential equations, and linear algebra only
 after the corresponding mathematics prerequisites. Introductory Python,
 NumPy, and plotting material is not selected because it overlaps the stronger
 A30-facing donor. Any adapted component remains CC BY-NC-SA 4.0 and separate
-from original O002 CC BY-SA text.
+from original O002 CC0 text.
 
 ### Research Software Engineering with Python
 

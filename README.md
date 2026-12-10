@@ -50,5 +50,5 @@ powershell -ExecutionPolicy Bypass -File scripts/build.ps1 -Mode Candidate
 
 ## Lisensi
 
-Teks tersedia menurut CC BY-SA 4.0 ([LICENSE-TEXT.md](LICENSE-TEXT.md)); kode asli menurut MIT
-([LICENSE-CODE.md](LICENSE-CODE.md)).
+Teks dan kode asli dibuat oleh AI dan didedikasikan ke domain publik dengan CC0 1.0
+([LICENSE-TEXT.md](LICENSE-TEXT.md), [LICENSE-CODE.md](LICENSE-CODE.md)).

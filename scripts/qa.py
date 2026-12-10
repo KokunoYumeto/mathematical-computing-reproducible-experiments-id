@@ -189,7 +189,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     require(index.is_file(), "output/index.html tidak ditemukan")
     index_html = index.read_text(encoding="utf-8")
     require(re.search(r'<html[^>]+lang="id"', index_html) is not None, "bahasa index HTML bukan id")
-    require("CC BY-SA 4.0" in index_html and "MIT" in index_html, "pemberitahuan lisensi hilang dari index")
+    require("CC0 1.0" in index_html, "pemberitahuan lisensi hilang dari index")
 
     external_runtime_pattern = re.compile(r'<(?:script|link|img|source|video|audio)\b[^>]*(?:src|href)="https?://', re.IGNORECASE)
     mathml_count = 0

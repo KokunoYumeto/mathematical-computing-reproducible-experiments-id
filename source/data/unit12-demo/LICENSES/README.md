@@ -1,3 +1,3 @@
 # Lisensi paket demonstrasi
 
-Dokumentasi paket ini berlisensi CC BY-SA 4.0. Kode contoh berlisensi MIT.
+Dokumentasi dan kode contoh paket ini didedikasikan ke domain publik dengan CC0 1.0.

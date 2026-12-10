@@ -415,7 +415,7 @@ pilihan kasus batas, dan penalaran matematis tetap diperlukan.
 
 ## Artefak pendamping deterministik {#sec-o002-p02-artifact}
 
-Kode pendamping asli berlisensi MIT berada di
+Kode pendamping asli berada di
 `source/code/primer02_control_files.py`. Dari akar proyek, jalankan:
 
 ```text

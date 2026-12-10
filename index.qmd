@@ -123,9 +123,9 @@ sebagai sumber prosa, latihan, gambar, data, atau kode yang disalin maupun
 diadaptasi ke edisi ini. Penyebutan mereka tidak menyiratkan dukungan atau
 pengesahan.
 
-Teks asli edisi ini berlisensi **CC BY-SA 4.0**; kode asli berlisensi **MIT**.
-Pemakaian ulang harus mempertahankan atribusi, pemberitahuan lisensi, dan
-catatan perubahan yang diwajibkan.
+Teks dan kode asli edisi ini dibuat oleh AI. Menurut pemahaman kami, keduanya
+tidak dilindungi hak cipta; sejauh ada hak, hak itu didedikasikan ke domain
+publik dengan **CC0 1.0**.
 
 ::: {.content-visible unless-format="epub"}
 Berkas lengkap tersedia sebagai [lisensi teks](LICENSE-TEXT.md),

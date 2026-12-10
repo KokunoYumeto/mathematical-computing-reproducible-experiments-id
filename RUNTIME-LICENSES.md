@@ -2,8 +2,8 @@
 
 Pembaca HTML mandiri dibangun dengan **Quarto 1.9.37**. Quarto menyalin
 komponen runtime berikut ke `site_libs/`; berkas-berkas itu bukan karya asli
-O002 dan tidak tercakup oleh lisensi CC BY-SA 4.0 untuk teks buku ataupun
-pernyataan lisensi MIT untuk kode contoh O002.
+O002 dan tidak tercakup oleh dedikasi CC0 1.0 untuk teks buku dan kode contoh
+O002.
 
 | Komponen yang dikemas | Berkas | Lisensi upstream |
 |---|---|---|

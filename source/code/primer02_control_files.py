@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: CC0-1.0
 """Kode pendamping Primer P02: kontrol, koleksi, fungsi, modul, dan berkas."""
 
 from __future__ import annotations

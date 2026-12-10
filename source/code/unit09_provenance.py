@@ -388,7 +388,7 @@ def build_manifest(
             role="kode transformasi dan manifest",
             provenance="kode asli proyek O002",
             rights={
-                "license": "MIT",
+                "license": "CC0-1.0",
                 "license_file": "LICENSE-CODE.md",
                 "third_party_material": False,
             },

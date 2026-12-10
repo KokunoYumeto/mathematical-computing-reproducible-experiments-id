@@ -22,8 +22,8 @@ actually run.
   work. Unit 5 includes a compulsory locally executed SageMath lab. Units 6 and
   11 include tested SciPy work. Unit 11 keeps its bisection path in A30 and
   visibly gates B30/B40/B70 extensions.
-- Original reader text is CC BY-SA 4.0 and original code is MIT. Runtime
-  components retain their own licenses. Comparator books contribute no reader
+- Original reader text and original code are dedicated to the public domain
+  under CC0 1.0. Runtime components retain their own licenses. Comparator books contribute no reader
   bytes to this release.
 
 ## Frozen toolchains and executable evidence

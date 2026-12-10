@@ -144,7 +144,7 @@ class Unit09ProvenanceTests(unittest.TestCase):
             manifest["lineage"]["output"],
             manifest["artifacts"]["derived_data"]["sha256"],
         )
-        self.assertEqual(manifest["artifacts"]["code"]["rights"]["license"], "MIT")
+        self.assertEqual(manifest["artifacts"]["code"]["rights"]["license"], "CC0-1.0")
         self.assertFalse(
             manifest["artifacts"]["raw_data"]["rights"]["third_party_material"]
         )

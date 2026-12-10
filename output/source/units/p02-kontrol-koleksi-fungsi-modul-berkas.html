@@ -754,7 +754,7 @@ Daftar&nbsp;3.13
 </section>
 <section id="sec-o002-p02-artifact" class="level2" data-number="3.10">
 <h2 data-number="3.10" class="anchored" data-anchor-id="sec-o002-p02-artifact"><span class="header-section-number">3.10</span> Artefak pendamping deterministik</h2>
-<p>Kode pendamping asli berlisensi MIT berada di <code>source/code/primer02_control_files.py</code>. Dari akar proyek, jalankan:</p>
+<p>Kode pendamping asli berada di <code>source/code/primer02_control_files.py</code>. Dari akar proyek, jalankan:</p>
 <pre class="text"><code>python source/code/primer02_control_files.py --output-dir output/primer02-demo</code></pre>
 <p>Perintah tersebut membuat <code>values.txt</code>, <code>measurements.csv</code>, <code>summary.json</code>, dan <code>manifest.json</code>. Semua keluaran memakai UTF-8, LF, urutan medan tetap, dan serialisasi JSON kanonis. Manifest mencatat jalur relatif, ukuran byte, dan SHA-256 dari tiga artefak data. Ia tidak memakai jaringan, waktu saat ini, folder pengguna, atau bilangan acak.</p>
 <p>Jalankan tes pendamping dengan:</p>

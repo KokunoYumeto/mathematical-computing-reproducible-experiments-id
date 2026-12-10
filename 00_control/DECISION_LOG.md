@@ -200,3 +200,15 @@ or alternate forms. No reader, exercise, code, or backend replacement is
 justified. `GLOSSARY_ID_ID.md` and `TERMINOLOGY_QA_ID_ARXIV.md` make the
 evidence and choices durable; README records the exact model disclosure
 `OpenAI Codex gpt-5.6-sol, Ultra` without displacing any attribution.
+
+## O002-D021 - Text and code dedicated to the public domain under CC0 1.0
+
+The book's text and code were produced by AI: OpenAI Codex (GPT-5.6 Sol at
+reasoning effort ultra) wrote the book, and OpenAI Codex (GPT-6 Astra at
+reasoning effort ultra) produced the PDF, LaTeX and EPUB format edition of
+3 October 2026. They have no human author and, in our understanding, are not
+protected by copyright; where any right exists nonetheless, it is dedicated to
+the public domain under CC0 1.0. This replaces the CC BY-SA 4.0 and MIT labels
+in the entries above, for every version of the text and code, and the author
+line names the AI. Runtime components and the comparator works keep their own
+terms.

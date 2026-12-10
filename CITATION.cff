@@ -3,9 +3,9 @@ message: "Jika Anda menggunakan edisi ini, sitasilah buku ini dengan metadata be
 title: "Komputasi Matematis dan Eksperimen yang Dapat Direproduksi — Bahasa Indonesia"
 type: book
 authors:
-  - name: "Floris"
+  - name: "OpenAI Codex (GPT-5.6 Sol dengan reasoning effort ultra)"
 version: "2026.08.22.1"
 date-released: 2026-08-22
-license: CC-BY-SA-4.0
+license: CC0-1.0
 repository-code: "https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id"
 url: "https://kokunoyumeto.github.io/mathematical-computing-reproducible-experiments-id/"

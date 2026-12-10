@@ -162,7 +162,7 @@ Manifest mencatat secara terpisah:
 - data turunan beserta rumus transformasinya;
 - konfigurasi;
 - identitas lingkungan; dan
-- kode Unit 9, yang menunjuk `LICENSE-CODE.md` dan lisensi MIT.
+- kode Unit 9, yang menunjuk `LICENSE-CODE.md` dan dedikasi CC0 1.0.
 
 Data contoh tidak memuat bahan pihak ketiga. Rekaman itu tidak dipakai untuk
 membuat klaim lisensi menyeluruh atas setiap berkas proyek. Jika sebuah gambar

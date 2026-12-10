@@ -1,6 +1,6 @@
 """Pendamping eksekusi untuk Primer P01.
 
-Kode asli proyek O002 dan dilisensikan dengan lisensi MIT; lihat
+Kode asli proyek O002, didedikasikan ke domain publik dengan CC0 1.0; lihat
 ``LICENSE-CODE.md``. Modul ini sengaja hanya memakai pustaka standar Python
 agar eksperimen pertama dapat dijalankan pada lingkungan lokal yang bersih.
 """

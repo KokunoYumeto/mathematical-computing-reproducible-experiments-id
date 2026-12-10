@@ -51,7 +51,7 @@
       "kind": "notebook",
       "path": "source/notebooks/o002-p01-clean-kernel.ipynb",
       "producer": "cmp-o002-p01-notebook-generator",
-      "sha256": "aaed184f0a5601a7567a66e5a0ac0ef55d80a665fcb522405962e174419f21c2",
+      "sha256": "93173957a7684b917416b2f74bd5c904264ca330549a42b41901eb7d44809ff9",
       "state": "current"
     },
     {
@@ -155,7 +155,7 @@
       "kind": "result_json",
       "path": "output/unit09-results.json",
       "producer": "cmp-o002-u09-code",
-      "sha256": "9ba59ea2333f57a9f19fb9aff0cc00deb2b74972151bc8efbed1de5fd170c54f",
+      "sha256": "e6674aefd56c8f15e38ce3c791322a9834cd9fee5c2f98065bdcb7c6ed5534b0",
       "state": "current"
     },
     {
@@ -173,7 +173,7 @@
       "kind": "result_json",
       "path": "output/unit12-results.json",
       "producer": "cmp-o002-u12-code",
-      "sha256": "9234f0e1def6bc5780f04023b3ab2061708237ad1711045ca27f4fc92eb2dd0d",
+      "sha256": "94567318cc52ab9fcc8632ca208760daf8398edf2bded6f02e519610a7cbc887",
       "state": "current"
     },
     {
@@ -272,7 +272,7 @@
         "receipt-o002-bundle",
         "receipt-o002-pdf-visual"
       ],
-      "sha256": "f9d3df201c03107be3a3e6f61dd6798485cf20bc35ae14f2911ab212789b5038",
+      "sha256": "aa1194a9116b6f95140a06c21a135fa1687c623b434b5173dcec430e8440f08e",
       "state": "current"
     },
     {
@@ -285,7 +285,7 @@
         "receipt-o002-bundle",
         "receipt-o002-epub"
       ],
-      "sha256": "8e9e35dd54be8524a8b7752df0a7285749db4c80fc5a10271eb841c01c0c748d",
+      "sha256": "3dd12be0c7ddac1d367b7e97f3729b69d505fd72dba1aa89ca9fad84572523df",
       "state": "current"
     },
     {
@@ -313,322 +313,322 @@
     {
       "id": "cmp-o002-p01-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/p01-menjalankan-eksperimen-python.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p01-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/primer01_execution.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p01-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_primer01.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p02-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/p02-kontrol-koleksi-fungsi-modul-berkas.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p02-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/primer02_control_files.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p02-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_primer02.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u01-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/01-komputasi-bukti.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u01-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit01_experiment.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u01-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit01.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u02-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/02-objek-fungsi.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u02-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit02_objects.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u02-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit02.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u03-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/03-array-vektorisasi.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u03-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit03_arrays.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u03-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit03.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u04-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/04-visualisasi-integritas.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u04-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit04_visualization.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u04-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit04.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u05-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/05-eksak-simbolik-sage.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u05-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit05_symbolic.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u05-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit05.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u06-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/06-titik-mengambang-stabilitas.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u06-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit06_floating.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u06-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit06.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u07-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/07-rancangan-eksperimen.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u07-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit07_experiment_design.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u07-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit07.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u08-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/08-pengujian-validasi.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u08-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit08_validation.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u08-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit08.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u09-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/09-data-konfigurasi-provenans.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u09-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit09_provenance.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u09-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit09.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u10-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/10-otomasi-pipa.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u10-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit10_pipeline.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u10-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit10.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u11-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/11-eksperimen-numerik.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u11-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit11_numerical.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u11-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit11.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u12-text",
       "kind": "reader_text",
-      "license": "CC BY-SA 4.0",
+      "license": "CC0-1.0",
       "path": "source/units/12-proyek-akhir.qmd",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u12-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit12_capstone.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u12-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit12.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p01-notebook-generator",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "scripts/make_notebook_supplement.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-p01-notebook-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_notebook_supplement.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u05-sage-code",
       "kind": "software",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "source/code/unit05_sage_lab.py",
       "source": "src-o002-original"
     },
     {
       "id": "cmp-o002-u05-sage-test",
       "kind": "test",
-      "license": "MIT",
+      "license": "CC0-1.0",
       "path": "tests/test_unit05_sage.py",
       "source": "src-o002-original"
     }
@@ -2785,7 +2785,7 @@
       "status": "pass"
     },
     {
-      "evidence": "all admitted expression is original CC BY-SA 4.0 text and MIT code",
+      "evidence": "all admitted expression is original text and code, dedicated to the public domain under CC0 1.0",
       "id": "qa-o002-rights-provenance",
       "receipt_ids": [],
       "required_for_b80": true,
@@ -3514,7 +3514,7 @@
     {
       "id": "src-o002-original",
       "identity": "local independently authored source",
-      "license": "CC BY-SA 4.0 text; MIT code",
+      "license": "CC0-1.0 (text and code)",
       "role": "original",
       "title": "O002 original Indonesian coursebook",
       "used_in_current_units": true
