@@ -46,7 +46,7 @@
       "state": "current"
     },
     {
-      "bytes": 4014,
+      "bytes": 4013,
       "id": "art-o002-p01-notebook",
       "kind": "notebook",
       "path": "source/notebooks/o002-p01-clean-kernel.ipynb",
@@ -173,7 +173,7 @@
       "kind": "result_json",
       "path": "output/unit12-results.json",
       "producer": "cmp-o002-u12-code",
-      "sha256": "94567318cc52ab9fcc8632ca208760daf8398edf2bded6f02e519610a7cbc887",
+      "sha256": "66671ac3d0c3a5e1a71a50396234c41840859ce8fe854e0830ee0ccaaa1518c7",
       "state": "current"
     },
     {
@@ -263,7 +263,7 @@
       "state": "current"
     },
     {
-      "bytes": 754845,
+      "bytes": 737774,
       "id": "art-o002-reader-pdf",
       "kind": "reader_pdf",
       "path": "output/Komputasi-Matematis-dan-Eksperimen-yang-Dapat-Direproduksi.pdf",
@@ -272,11 +272,11 @@
         "receipt-o002-bundle",
         "receipt-o002-pdf-visual"
       ],
-      "sha256": "aa1194a9116b6f95140a06c21a135fa1687c623b434b5173dcec430e8440f08e",
+      "sha256": "64f66963137738377e5430a1da33cfe10e54bb081cd71ab6bf76a442ed3ada63",
       "state": "current"
     },
     {
-      "bytes": 291212,
+      "bytes": 291298,
       "id": "art-o002-reader-epub",
       "kind": "reader_epub",
       "path": "output/Komputasi-Matematis-dan-Eksperimen-yang-Dapat-Direproduksi.epub",

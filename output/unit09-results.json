@@ -1,7 +1,7 @@
 {
   "artifacts": {
     "code": {
-      "bytes": 16458,
+      "bytes": 16462,
       "logical_path": "source/code/unit09_provenance.py",
       "media_type": "text/x-python; charset=utf-8",
       "provenance": "kode asli proyek O002",
