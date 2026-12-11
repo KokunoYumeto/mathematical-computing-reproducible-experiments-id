@@ -263,7 +263,7 @@
       "state": "current"
     },
     {
-      "bytes": 737774,
+      "bytes": 846218,
       "id": "art-o002-reader-pdf",
       "kind": "reader_pdf",
       "path": "output/Komputasi-Matematis-dan-Eksperimen-yang-Dapat-Direproduksi.pdf",
@@ -272,11 +272,11 @@
         "receipt-o002-bundle",
         "receipt-o002-pdf-visual"
       ],
-      "sha256": "64f66963137738377e5430a1da33cfe10e54bb081cd71ab6bf76a442ed3ada63",
+      "sha256": "19a2580a74131d0f29b9b3c1381f210cb6cd8bb7c614479245e687ce82b412ed",
       "state": "current"
     },
     {
-      "bytes": 291298,
+      "bytes": 291331,
       "id": "art-o002-reader-epub",
       "kind": "reader_epub",
       "path": "output/Komputasi-Matematis-dan-Eksperimen-yang-Dapat-Direproduksi.epub",
@@ -285,7 +285,7 @@
         "receipt-o002-bundle",
         "receipt-o002-epub"
       ],
-      "sha256": "3dd12be0c7ddac1d367b7e97f3729b69d505fd72dba1aa89ca9fad84572523df",
+      "sha256": "bcd9e0f0b46978c3306dee9fa22e8926c57795103a7054ecf4444bf99014fa55",
       "state": "current"
     },
     {
