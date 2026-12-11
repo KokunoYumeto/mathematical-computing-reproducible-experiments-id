@@ -6,7 +6,7 @@ lab Python, SciPy, dan SageMath yang berjalan secara lokal, sebagai pembaca HTML
 mengandaikan kalkulus, aljabar linear, atau persamaan diferensial.
 
 [Baca daring](https://kokunoyumeto.github.io/mathematical-computing-reproducible-experiments-id/) ·
-[PDF](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/download/v2026.08.22.1/00-b80-id.pdf) · [EPUB](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/download/v2026.08.22.1/03-b80-id.epub)
+[PDF](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/download/v2026.12.11/00-b80-id.pdf) · [EPUB](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/download/v2026.12.11/03-b80-id.epub)
 
 ## Cara pembuatan
 
@@ -26,9 +26,9 @@ tidak berubah. Masih mungkin ada kesalahan.
 
 ## Isi
 
-- [Rilis v2026.08.22.1](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/tag/v2026.08.22.1): edisi format (PDF 135 halaman, LaTeX kumulatif, sumber dan skrip reproduksi, EPUB) dan
-  berkas rilis pertama (PDF 159 halaman, EPUB, sumber Quarto dan backend yang dapat disunting, paket luring);
-  [rilis 12-unit v2026.08.22](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/tag/v2026.08.22).
+- [Rilis v2026.12.11](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/tag/v2026.12.11): edisi format (PDF 135 halaman, LaTeX kumulatif, sumber dan skrip reproduksi, EPUB) dan
+  berkas rilis (PDF 159 halaman, EPUB, sumber Quarto dan backend yang dapat disunting, paket luring). Rilis terdahulu,
+  termasuk [rilis 12-unit v2026.08.22](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases/tag/v2026.08.22), tetap tersedia di [halaman rilis](https://github.com/KokunoYumeto/mathematical-computing-reproducible-experiments-id/releases).
 - `source/`: sumber pembaca (Quarto); `tests/`: pengujian; `backend/`: rekaman stabil; `output/` dan `docs/`: pembaca
   terbangun (situs Pages diterbitkan dari pohon rilis yang telah diverifikasi); `00_control/`: catatan kendali.
 - Istilah utama: [glosarium id-ID](GLOSSARY_ID_ID.md) dan
