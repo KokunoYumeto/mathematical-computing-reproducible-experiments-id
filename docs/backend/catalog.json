@@ -155,7 +155,7 @@
       "kind": "result_json",
       "path": "output/unit09-results.json",
       "producer": "cmp-o002-u09-code",
-      "sha256": "fa51f5e73d1acbc90197aa605a66df78eaaf9339e169cc33cad059c31d349a90",
+      "sha256": "1ef5d2bb305138d915859106bd4a5a0266a6f1175f07cafb0742c3983db5e1b0",
       "state": "current"
     },
     {
