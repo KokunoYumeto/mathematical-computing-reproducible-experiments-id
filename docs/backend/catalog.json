@@ -263,7 +263,7 @@
       "state": "current"
     },
     {
-      "bytes": 748404,
+      "bytes": 758850,
       "id": "art-o002-reader-pdf",
       "kind": "reader_pdf",
       "path": "output/Komputasi-Matematis-dan-Eksperimen-yang-Dapat-Direproduksi.pdf",
@@ -272,7 +272,7 @@
         "receipt-o002-bundle",
         "receipt-o002-pdf-visual"
       ],
-      "sha256": "f830d7d18df884003f4c744ec8e742bf496c6745fa0c6d2e3c2da8ebcacf1e86",
+      "sha256": "94348f7b5ef0d4f62be85f6cd944ca3cc4aa70329ad207a04f089528c085216f",
       "state": "current"
     },
     {
